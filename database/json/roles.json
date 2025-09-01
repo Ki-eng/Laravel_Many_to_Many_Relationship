@@ -1,0 +1,14 @@
+[
+    {
+        "role" : "Administrator"
+    },
+    {
+        "role" : "Author"
+    },
+    {
+        "role" : "Contributor"
+    },
+    {
+        "role" : "Editor"
+    }
+]

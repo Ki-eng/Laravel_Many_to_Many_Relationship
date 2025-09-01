@@ -1,0 +1,22 @@
+[
+    {
+        "userId" : "1",
+        "roleId" : "3"
+    },
+    {
+        "userId" : "1",
+        "roleId" : "4"
+    },
+    {
+        "userId" : "4",
+        "roleId" : "4"
+    },
+    {
+        "userId" : "4",
+        "roleId" : "1"
+    },
+    {
+        "userId" : "1",
+        "roleId" : "2"
+    }
+]
